@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maa Annapurna Home Service | Authentic Bengali Food</title>
+    <style>
+        :root {
+            --primary: #800000;
+            --accent: #ffb703;
+            --text-dark: #2b2d42;
+            --bg-light: #fdfaf6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 1.2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com') center/cover no-repeat;
+            height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: 3rem auto;
+            padding: 0 1rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .card-text {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+
+        .order-btn {
+            background-color: #25d366;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            background-color: #128c7e;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Maa <span>Annapurna</span> Home Service</h1>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Gharer Moto Shuddho O Shuswadu Bangali Khabar</h2>
+        <p>Ghoroya bhabe tiri khabar software engineer, student o poribarer jonno protidin pounchhe dewa hoy.</p>
+    </section>
+
+    <section class="section">
+        <div class="section-title">
+            <h3>Amader Menu</h3>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <img src="https://unsplash.com" alt="Shorshe Ilish" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Shorse Ilish Thali</div>
+                    <div class="card-text">Bhat, Shuswadu Shorshe Ilish (1 pc), Dal, Bhaja ebong Chutney.</div>
+                    <div class="card-footer">
+                        <span class="price">₹250</span>
+                        <a href="https://wa.me" class="order-btn" target="_blank">WhatsApp Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="Kosha Mangsho" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Mutton Kosha Thali</div>
+                    <div class="card-text">Fragrant Bhat ba Luchi, Ghoroya Mutton Kosha (3 pcs), Dal o Alubhaja.</div>
+                    <div class="card-footer">
+                        <span class="price">₹280</span>
+                        <a href="https://wa.me" class="order-btn" target="_blank">WhatsApp Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="Rui Macher Jhol" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Rui Macher Ghoroya Thali</div>
+                    <div class="card-text">Protidinel ranna bhat, Rui macher jhol, torkari, dal ebong bhaja.</div>
+                    <div class="card-footer">
+                        <span class="price">₹120</span>
+                        <a href="https://wa.me" class="order-btn" target="_blank">WhatsApp Order</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Maa Annapurna Home Service. Serving Health & Happiness.</p>
+    </footer>
+
+</body>
+</html>
